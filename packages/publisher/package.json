@@ -10,10 +10,10 @@
     "access": "public"
   },
   "scripts": {
-    "start": "echo \"No start specified\"",
+    "start": "node init && echo \"No start specified\"",
     "serve": "echo \"No serve specified\"",
-    "build": "echo \"No build specified\"",
-    "build:travis": "echo \"No build:travis specified\"",
+    "build": "node init && echo \"No build specified\"",
+    "build:travis": "node init && echo \"No build:travis specified\"",
     "test": "echo \"No test specified\"",
     "test:eslint": "echo \"No test:eslint specified\"",
     "deploy": "echo \"No deploy specified\"",
