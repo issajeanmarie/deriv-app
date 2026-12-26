@@ -25,8 +25,8 @@
     "test": "echo \"No test specified\"",
     "test:eslint": "eslint \"./src/**/*.?(js|jsx)\"",
     "serve": "echo \"Serving...\" && webpack --progress --watch --config \"./build/webpack.config.js\"",
-    "build:travis": "rimraf dist && webpack --config \"./build/webpack.config.js\"  --mode=production",
-    "build": "f () { webpack --config \"./build/webpack.config.js\" --env base $1;}; f"
+    "build:travis": "node init && rimraf dist && webpack --config \"./build/webpack.config.js\"  --mode=production",
+    "build": "node init && f () { webpack --config \"./build/webpack.config.js\" --env base $1;}; f"
   },
   "bugs": {
     "url": "https://github.com/reza-fs/deriv-app/issues"

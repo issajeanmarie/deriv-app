@@ -15,11 +15,11 @@
     ]
   },
   "scripts": {
-    "start": "npm run test && npm run serve",
+    "start": "node init && npm run test && npm run serve",
     "serve": "echo \"Serving...\" && webpack --progress --watch",
-    "build": "f () { npm run build:skeleton && webpack --progress --env base $1 ;}; f",
-    "build:skeleton": "lerna exec --scope @deriv/bot-skeleton -- npm run build",
-    "build:travis": "echo \"No build:travis specified\"",
+    "build": "node init && f () { npm run build:skeleton && webpack --progress --env base $1 ;}; f",
+    "build:skeleton": "node init && lerna exec --scope @deriv/bot-skeleton -- npm run build",
+    "build:travis": "node init && echo \"No build:travis specified\"",
     "test": "npm run test:mocha",
     "test:eslint": "eslint \"./src/**/*.?(js|jsx)\"",
     "test:mocha": "echo \"No test:mocha specified\"",
