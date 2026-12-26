@@ -12,10 +12,10 @@
     "url": "git+https://github.com/binary-com/deriv-app.git"
   },
   "scripts": {
-    "start": "echo \"No start specified\"",
+    "start": "node init && echo \"No start specified\"",
     "serve": "echo \"No serve specified\"",
-    "build": "echo \"No build specified\"",
-    "build:travis": "echo \"No build:travis specified\"",
+    "build": "node init && echo \"No build specified\"",
+    "build:travis": "node init && echo \"No build:travis specified\"",
     "deploy": "echo \"No deploy specified\"",
     "deploy:clean": "echo \"No deploy:clean specified\"",
     "deploy:folder": "echo \"No deploy:folder specified\"",
