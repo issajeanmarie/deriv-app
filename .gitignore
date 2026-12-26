@@ -2,7 +2,6 @@
 .idea/
 .grunt/
 .sass-cache/
-.vscode/
 dist/
 node_modules/
 packages/**/scripts/CNAME
@@ -18,5 +17,5 @@ packages/account/lib/
 packages/components/.out
 packages/p2p/lib/
 packages/dashboard/lib/
-.env
 
+config.bat
